@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basketball Store</title>
+    <style>
+        body { margin:0; font-family: Arial; background:#f4f4f4;}
+        header { background:#ff6a00; color:white; padding:15px; text-align:center;}
+        nav { background:#222; padding:10px; text-align:center;}
+        nav a { color:white; margin:0 15px; text-decoration:none; font-weight:bold;}
+        nav a:hover { color:#ff6a00;}
+        .hero { height:300px; display:flex; align-items:center; justify-content:center; font-size:30px; color:white;
+                background:url('https://images.unsplash.com/photo-1519861531473-9200262188bf') center/cover;}
+        .container { padding:20px;}
+        .products { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px;}
+        .card { background:white; padding:15px; border-radius:10px; text-align:center; box-shadow:0 0 10px rgba(0,0,0,0.1);}
+        .card img { width:100%; border-radius:10px;}
+        .card button { background:#ff6a00; border:none; color:white; padding:10px; margin-top:10px; cursor:pointer; border-radius:5px;}
+        footer { background:#222; color:white; text-align:center; padding:10px; margin-top:20px;}
+    </style>
+</head>
+<body>
+<header>
+    <h1>🏀 Basketball Store</h1>
+    <p>Best Balls for Champions</p>
+</header>
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="#">Contact</a>
+</nav>
+<div class="hero">Play Like a Pro 🏀</div>
+<div class="container">
+    <h2>Our Products</h2>
+    <div class="products">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1584467735871-8a42d58cfb7f">
+            <h3>Pro Basketball</h3>
+            <p>$25</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07f">
+            <h3>Outdoor Ball</h3>
+            <p>$20</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b">
+            <h3>Training Ball</h3>
+            <p>$18</p>
+            <button>Buy Now</button>
+        </div>
+    </div>
+</div>
+<footer>
+    <p>© 2026 Basketball Store</p>
+</footer>
+</body>
+</html>
